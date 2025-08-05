@@ -1,0 +1,15 @@
+﻿@model Diary
+
+<div class="text-center">
+	<h2>Delete Diary Entry</h2>
+</div>
+
+<form asp-action="Delete" method="post">
+	<label asp-for="Title" class="form-label mt-4">Title</label>
+	<input asp-for="Title" type="text" class="form-control" />
+	<label asp-for="Author" class="form-label mt-4">Author</label>
+	<input asp-for="Author" type="text" class="form-control" />
+	<label asp-for="Description" class="form-label mt-4">Content</label>
+	<input asp-for="Description" type="text" class="form-control" />
+	<button type="submit" class="btn btn-danger mt-4">Delete</button>
+</form>
